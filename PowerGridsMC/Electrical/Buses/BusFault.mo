@@ -37,6 +37,6 @@ algorithm
 equation
   i = Y*v;
   annotation(
-    Icon(coordinateSystem(grid = {2, 2}), graphics = {Line(origin = {61.02, -34}, points = {{-3.01972, 29.9973}, {12.98, 14}, {-17.02, -4}, {10, -32}}, color = {238, 46, 47}, thickness = 3, arrow = {Arrow.None, Arrow.Filled}, arrowSize = 16), Text(visible = showPortData, textColor = {28, 108, 200}, extent = {{-168, 50}, {-30, 20}}, textString = DynamicSelect("V", if showDataOnDiagramsPu then String((port.U/port.UNom), "6.3f") else String((port.U/1000), "9.2f"))), Text(visible = showPortData, textColor = {28, 108, 200}, extent = {{-162, -20}, {-26, -50}}, textString = DynamicSelect("Uph", (String(((port.UPhase*180)/3.14159), "4.1f") + "°")))}),
+    Icon(coordinateSystem(grid = {2, 2}), graphics = {Line(origin = {61.02, -34}, points = {{-3.01972, 29.9973}, {12.98, 14}, {-17.02, -4}, {10, -32}}, color = {238, 46, 47}, thickness = 3, arrow = {Arrow.None, Arrow.Filled}, arrowSize = 16), Text(visible = showPortData, textColor = {28, 108, 200}, extent = {{-168, 50}, {-30, 20}}, textString = DynamicSelect("V", if showDataOnDiagramsPu then String((port.U/port.UNom), format="6.3f") else String((port.U/1000), format="9.2f"))), Text(visible = showPortData, textColor = {28, 108, 200}, extent = {{-162, -20}, {-26, -50}}, textString = DynamicSelect("Uph", (String(((port.UPhase*180)/3.14159), format="4.1f") + "°")))}),
     Diagram(coordinateSystem(grid = {2, 2})));
 end BusFault;
