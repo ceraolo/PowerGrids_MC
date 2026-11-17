@@ -33,9 +33,9 @@ model LoadZeta "Load model with impedance specified by PRef QRef and URef"
         textColor = {238, 46, 47}, extent={{-100,46},{-14,24}},
         textString = DynamicSelect("P",
         if showDataOnDiagramsPu then
-          String(-port.PGenPu, "6.3f")
+          String(-port.PGenPu, format="6.3f")
         else
-          String((port.S.re/1000000), format="9.2f")),
+          String((port.S.re/1.e6), format="9.2f")),
           horizontalAlignment = TextAlignment.Right),
       Text(
         visible = showPortData,
@@ -43,6 +43,6 @@ model LoadZeta "Load model with impedance specified by PRef QRef and URef"
         extent={{14,46},{92,24}},
         textString = DynamicSelect("Q",
         if showDataOnDiagramsPu then
-          String(-port.QGenPu, "6.3f") else
-          String((port.S.im/1000000), format="-9.2f")),horizontalAlignment = TextAlignment.Left)}));
+          String(-port.QGenPu, format="6.3f") else
+          String((port.S.im/1.e6), format="-9.2f")),horizontalAlignment = TextAlignment.Left)}));
 end LoadZeta;

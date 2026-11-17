@@ -55,9 +55,9 @@ package PFT
         Placement(transformation(origin = {14, -2}, extent = {{-10, 10}, {10, -10}}, rotation = 90)));
       PowerGridsMC.Electrical.Branches.TransformerFixedRatio TGEN(R = 0.15e-2*419^2/500, SNom = 500000000, UNomA = 21000, UNomB = 419000, X = 16e-2*419^2/500, portVariablesPhases = true, showPortData = true, portVariablesPu = true, rFixed = 419/21) annotation(
         Placement(transformation(origin = {-4, -2}, extent = {{-10, -10}, {10, 10}})));
-      PowerGridsMC.Electrical.Buses.EquivalentGridR GRID(R_X = 1/10, SNom = 500000000, SSC = 2500000000, UNom = 380000, c = 1.1, portVariablesPhases = true, portVariablesPu = true) annotation(
+      PowerGridsMC.Electrical.Buses.EquivalentGridR GRID(R_X = 1/10, SNom = 500.e6, SSC = 2500.e6, UNom = 380.e3, c = 1.1, portVariablesPhases = true, portVariablesPu = true) annotation(
         Placement(transformation(origin={40,14},    extent = {{-10, -10}, {10, 10}})));
-      PowerGridsMC.Electrical.Loads.LoadAlphaBetaR GRIDL(alpha = 2, beta = 2, SNom = 500000000, UNom = 380000, portVariablesPhases = true) annotation(
+      PowerGridsMC.Electrical.Loads.LoadAlphaBetaR GRIDL(alpha = 2, beta = 2, SNom = 500.e6, UNom = 380000, portVariablesPhases = true) annotation(
         Placement(transformation(origin = {48, -14}, extent = {{-10, -10}, {10, 10}})));
       //    URef=GRIDL_.y[1, 1],              port.U
       //    UStart=GRIDL_.y[1, 1],            port.U
@@ -125,19 +125,19 @@ package PFT
                                         PStart=GEN_.y[1, 3],
                                         QStart=GEN_.y[1, 4],
                                     */
-      PowerGridsMC.Examples.IEEE14bus.ControlledGenNoPSS_R GEN(GEN(H = 4, SNom = 500000000, Tpd0 = 5.143, Tppd0 = 0.042, Tppq0 = 0.083, Tpq0 = 2.16, UNom = 21000, portVariablesPhases = true, raPu = 0, xdPu = 2, xlPu = 0.15, xpdPu = 0.35, xppdPu = 0.25, xppqPu = 0.3, xpqPu = 0.5, xqPu = 1.8)) annotation(
+      PowerGridsMC.Examples.IEEE14bus.ControlledGenNoPSS_R GEN(GEN(H = 4, SNom = 500.e6, Tpd0 = 5.143, Tppd0 = 0.042, Tppq0 = 0.083, Tpq0 = 2.16, UNom = 21000, portVariablesPhases = true, raPu = 0, xdPu = 2, xlPu = 0.15, xpdPu = 0.35, xppdPu = 0.25, xppqPu = 0.3, xpqPu = 0.5, xqPu = 1.8)) annotation(
         Placement(transformation(extent = {{-52, 0}, {-32, 20}})));
       PowerGridsMC.Electrical.Buses.Bus NTLV(SNom = 5e+08, UNom = 21000, portVariablesPhases = true, portVariablesPu = true) annotation(
         Placement(visible = true, transformation(origin = {-22, 10}, extent = {{-10, -10}, {10, 10}}, rotation = 90)));
       PowerGridsMC.Electrical.Buses.Bus NTHV(SNom = 5e+08, UNom = 380000, portVariablesPhases = true, portVariablesPu = true) annotation(
         Placement(visible = true, transformation(origin = {20, 10}, extent = {{-10, -10}, {10, 10}}, rotation = 90)));
-      PowerGridsMC.Electrical.Branches.TransformerFixedRatio TGEN(R = 0.15e-2*419^2/500, SNom = 500000000, UNomA = 21000, UNomB = 419000, X = 16e-2*419^2/500, portVariablesPhases = true, showPortData = true, portVariablesPu = true, rFixed = 419/21) annotation(
+      PowerGridsMC.Electrical.Branches.TransformerFixedRatio TGEN(R = 0.15e-2*419^2/500, SNom = 500.e6, UNomA = 21000, UNomB = 419.e3, X = 16e-2*419^2/500, portVariablesPhases = true, showPortData = true, portVariablesPu = true, rFixed = 419/21) annotation(
         Placement(visible = true, transformation(origin={0,10},     extent = {{-10, -10}, {10, 10}}, rotation = 0)));
-      PowerGridsMC.Electrical.Buses.EquivalentGridR GRID(R_X = 1/10, SNom = 500000000, SSC = 2500000000, UNom = 380000, c = 1.1, portVariablesPhases = true, portVariablesPu = true) annotation(
+      PowerGridsMC.Electrical.Buses.EquivalentGridR GRID(R_X = 1/10, SNom = 500.e6, SSC = 2500.e6, UNom = 380.e3, c = 1.1, portVariablesPhases = true, portVariablesPu = true) annotation(
         Placement(visible = true, transformation(origin={42,26},    extent = {{-10, -10}, {10, 10}}, rotation = 0)));
-      PowerGridsMC.Electrical.Loads.LoadAlphaBetaR GRIDL(alpha = 2, beta = 2, SNom = 500000000, UNom = 380000, portVariablesPhases = true) annotation(
+      PowerGridsMC.Electrical.Loads.LoadAlphaBetaR GRIDL(alpha = 2, beta = 2, SNom = 500.e6, UNom = 380.e3, portVariablesPhases = true) annotation(
         Placement(visible = true, transformation(origin = {50, -6}, extent = {{-10, -10}, {10, 10}}, rotation = 0)));
-      PowerGridsMC.Electrical.Loads.LoadAlphaBetaInputs Grid2(UNom = 380000, SNom = 500000000, alpha = 2, beta = 2) annotation(
+      PowerGridsMC.Electrical.Loads.LoadAlphaBetaInputs Grid2(UNom = 380.e3, SNom = 500.e6, alpha = 2, beta = 2) annotation(
         Placement(transformation(extent = {{20, -22}, {40, -2}})));
       Modelica.Blocks.Sources.Step stepQ(height = 76e6, startTime = 1) annotation(
         Placement(transformation(extent = {{-16, -28}, {-8, -20}})));

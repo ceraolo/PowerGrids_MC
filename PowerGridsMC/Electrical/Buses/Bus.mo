@@ -23,7 +23,7 @@ Bus model, can be used to connect other components to its port.
         textColor = {28, 108, 200},
         extent={{-168,34},{-30,12}},
         textString = DynamicSelect("V", if showDataOnDiagramsPu then String(
-           (port.U/port.UNom), "6.3f") else String((port.U/1000), format="9.2f"))),
+           (port.U/port.UNom), format="6.3f") else String((port.U/1000), format="9.2f"))),
       Text(
         visible = showPortData,
         textColor = {28, 108, 200},

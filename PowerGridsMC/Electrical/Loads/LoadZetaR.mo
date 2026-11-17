@@ -29,12 +29,12 @@ model LoadZetaR "Load model with impedance specified by PRef and QRef"
           visible=showPFdata,
           extent={{-110,56},{0,26}},
           lineColor={238,46,47},
-          textString=DynamicSelect("P", String(PGenPu, significantDigits=3))),
+          textString=DynamicSelect("P", String(port.PGenPu, significantDigits=3))),
        Text(
           visible=showPFdata,
           extent={{-2,56},{112,26}},
           lineColor={217,67,180},
-          textString=DynamicSelect("Q", String(QGenPu, significantDigits=3)))}),
+          textString=DynamicSelect("Q", String(port.QGenPu, significantDigits=3)))}),
                                            Documentation(info="<html>
 <p><i><span style=\"font-size: 12pt;\">Library PowerGridsMC is forked from https://github.com/PowerGrids/PowerGrids.</span></i></p>
 <p>************************** </p>
